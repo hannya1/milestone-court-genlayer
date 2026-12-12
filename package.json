@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"^1.2.0"},"description":"AI-judged milestone escrow for freelance work — GenLayer Intelligent Contract","license":"MIT","name":"milestone-court-genlayer","scripts":{"deploy":"node deploy/deploy.mjs","smoke-test":"node deploy/smoke-test.mjs"},"type":"module","version":"1.0.0"}

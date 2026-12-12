@@ -1,0 +1,4 @@
+node_modules/
+*.key
+agent-wallet-key
+.env

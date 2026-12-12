@@ -1,0 +1,12 @@
+{
+  "network": "GenLayer Studio Next (studioDevnet)",
+  "chain_id": 61997,
+  "rpc": "https://studio-dev.genlayer.com/api",
+  "explorer": "https://explorer-studio-dev.genlayer.com",
+  "deployer": "0x641cFbd7C09CdB3cd60d006D5781e5f00c6F6A4d",
+  "contract_address": "0xa0A0483B3dDefe6Cbf7ea3bdC3072315F5a30C35",
+  "deploy_tx": "0xa81614490672a43098dd5c612f81af8801cd86147c06a89a3703a145ae395b5b",
+  "receipt_status": 5,
+  "receipt_result": 1,
+  "job_count_read": "0"
+}
